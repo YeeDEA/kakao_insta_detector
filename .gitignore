@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Datasets (private conversation screenshots — never commit)
+kakao/
+insta/
+data/
+dataset/
+*.zip
+
+# Model checkpoints — except the shipped final weights
+*.h5
+*.ckpt
+checkpoints/
+# final_agent_model_pytorch.pth is intentionally tracked (Git LFS recommended)
+
+# OS
+.DS_Store
+Thumbs.db

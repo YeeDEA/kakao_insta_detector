@@ -1,0 +1,11 @@
+torch>=2.0
+torchvision>=0.15
+Pillow>=9.0
+numpy>=1.24
+pandas>=1.5
+scikit-learn>=1.2
+matplotlib>=3.7
+tqdm>=4.65
+
+# Only needed for the earlier Keras notebooks
+# tensorflow>=2.15
